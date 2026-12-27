@@ -398,9 +398,15 @@ function renderTest() {
   app.innerHTML = `
     <section class="panel dossier-panel parchment-dossier">
       ${errorHtml()}
-      <div class="dossier-file-tab">CASE ${String(state.testIndex + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}</div>
+      <div class="dossier-file-tab">
+  ${state.phase === 'pre' ? 'PRE-TEST' : 'POST-TEST'}
+  · QUESTION ${state.testIndex + 1} / ${total}
+</div>
       <div class="dossier-paper-content">
-        <div class="dossier-progress-wrap">
+        <div class="assessment-stage-banner ${state.phase}">
+  <div class="assessment-stage-label">${escapeHtml(assessmentTitle)}</div>
+  <p>${escapeHtml(assessmentNotice)}</p>
+</div>
           <div class="dossier-progress-heading">
             <span>${escapeHtml(phaseName)} · FILE ${state.testIndex + 1} OF ${total}</span>
           </div>
