@@ -221,3 +221,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Research analysis files
+analyze_research_data.py
+make_demo_csv.py
+requirements-analysis.txt
+demo_analysis_results/
+pilot_analysis_results/
+
+# Research exports
+demo_research_game_export.csv
+pilot_research_game_export.csv
+
+# Personal development guides
+BEGINNER_ANALYSIS_GUIDE.md
+BEGINNER_STEP_BY_STEP.md
+DEPLOY_TO_RAILWAY_BEGINNER_GUIDE.md
