@@ -349,6 +349,13 @@ function renderTest() {
   const isImage = item.item_type === 'image';
   const title = dossierTitle(item, state.testIndex);
   const phaseName = state.phase === 'pre' ? 'PRELIMINARY CASE FILES' : 'FINAL CASE FILES';
+  const assessmentTitle = state.phase === 'pre'
+  ? 'INITIAL ASSESSMENT — PRE-TEST'
+  : 'FINAL ASSESSMENT — POST-TEST';
+
+  const assessmentNotice = state.phase === 'pre'
+  ? 'You are about to begin your initial assessment. Answer each question based on your current knowledge, before investigating the cases.'
+  : 'You have completed all four investigations. You are now taking the final assessment. Answer each question independently, just as you did before the investigations.';
   const phaseSentence = state.phase === 'pre'
     ? 'These opening dossiers establish your starting deductions before the main investigations.'
     : 'These closing dossiers complete the investigation record using the other matched set of evidence.';
