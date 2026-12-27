@@ -1,0 +1,1 @@
+Place the documented training and test images in this folder. See the project README for the exact filenames and image-source tracking requirements. Do not commit private or unlicensed images to a public repository.
