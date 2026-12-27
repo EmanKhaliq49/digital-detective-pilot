@@ -241,7 +241,7 @@ function renderPreliminaryEvidenceBoard() {
     <article class="board-evidence-card ${state.boardEvidenceViewed.has(item.id) ? 'is-viewed' : ''}">
       <h3>Evidence ${item.number}</h3>
       <button class="board-evidence-image-button" type="button" data-board-evidence="${index}" aria-label="View ${escapeHtml(item.title)}">
-        <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="eager">
+        <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" decoding="async">
       </button>
       <p>${escapeHtml(item.title)}</p>
       <button class="board-view-button" type="button" data-board-evidence="${index}">
@@ -256,7 +256,7 @@ function renderPreliminaryEvidenceBoard() {
       <section class="board-evidence-dialog" role="dialog" aria-modal="true" aria-labelledby="boardEvidenceTitle">
         <div class="board-modal-topline"><span>CONFIDENTIAL · EXHIBIT ${evidence.number}</span><button type="button" id="closeBoardEvidence" aria-label="Close evidence">×</button></div>
         <h2 id="boardEvidenceTitle">${escapeHtml(evidence.title)}</h2>
-        <img src="${evidence.image}" alt="${escapeHtml(evidence.title)}">
+        <img src="${evidence.image}" alt="${escapeHtml(evidence.title)}" decoding="async">
         <p>${escapeHtml(evidence.detail)}</p>
         <div class="board-modal-actions"><button type="button" id="closeBoardEvidenceBottom" class="secondary">Return to evidence board</button></div>
       </section>
