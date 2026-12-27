@@ -1487,3 +1487,45 @@ body.show-preliminary-board .app-shell {
   .board-evidence-card p { font-size:.72rem; }
   .preliminary-board-footnote { flex-direction:column; }
 }
+
+/* Distinguish pre-test and post-test stages */
+
+.assessment-stage-banner {
+  padding: 18px 22px;
+  margin: 12px 0 22px;
+  border: 2px solid;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.assessment-stage-banner.pre {
+  background: #eee5d2;
+  border-color: #8a7048;
+}
+
+.assessment-stage-banner.post {
+  background: #eadbd3;
+  border-color: #702f35;
+}
+
+.assessment-stage-label {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.assessment-stage-banner.pre .assessment-stage-label {
+  color: #70552e;
+}
+
+.assessment-stage-banner.post .assessment-stage-label {
+  color: #702f35;
+}
+
+.assessment-stage-banner p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 14px;
+}
